@@ -21,6 +21,23 @@ Skills are structured knowledge packages that give AI coding agents domain-speci
 
 These skills follow the [Agent Skills](https://agentskills.io) open standard and work across multiple AI coding agents.
 
+### Quick Start
+
+First, clone or download the repository:
+
+```bash
+# Clone the repository
+git clone https://github.com/invertase/agent-skills.git
+cd agent-skills
+
+# Or download a specific skill directly
+curl -L https://github.com/invertase/agent-skills/archive/refs/heads/main.zip -o agent-skills.zip
+unzip agent-skills.zip
+cd agent-skills-main
+```
+
+Then copy the skill to your agent's skills directory (see below for each agent).
+
 ### Claude Code
 
 ```bash
